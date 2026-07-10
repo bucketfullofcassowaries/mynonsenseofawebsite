@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>POS identifier</title>
+  <link rel="icon" href="{{ url_for('static', filename='rose.png') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  <style>
+    p {
+      font-family: Arial, sans-serif;
+    }
+  </style>
+</head>
+
+<body style="background-color:powderblue;"> 
+
+<div style="text-align: center;">
+    <h2 class="heading1">Parts of Speech Identification</h2>
+</div>
+
+ 
+<div style="text-align: left;">
+<button id="getTextButton" type="button">Push for identification</button>
+</div>
+<br>
+<div class="container">
+<textarea id="insertText"  style= "display: inline-block; margin-right : 10%; margin-left: 3%">
+Insert text here.
+</textarea>
+
+<textarea id="displayText" style= "display: inline-block; ">
+Table will display here.
+</textarea>
+</div>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

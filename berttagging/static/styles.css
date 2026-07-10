@@ -1,0 +1,66 @@
+/*body{
+
+    background-color: rebeccapurple;
+    height: 250px;
+    width: 230px;
+}*/
+
+/*h2{
+    border: 20px cornflowerblue;
+    height: 20px;
+    width: 150px;
+    background-color: white;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    padding-left: 40px;
+    padding-right: 40px;
+}*/
+button{
+
+    display: table-cell;
+    width: 200px;
+    height: 20px;
+    color: rgb(0, 0, 0);
+    background-color: #ffffff;
+    border: 1px solid rgb(0, 0, 0) ;
+    border-radius: 6px;
+    margin-left: 3%;
+}
+
+text{
+    overflow: auto;
+    color: black;
+}
+
+.heading1 {
+    font-size: 30px;
+    display: inline-block;   /* Shrinks to fit text width */
+    white-space: nowrap;
+    margin: 0;
+    padding: 8px 12px;
+    background-color: #ffffff;
+    color: #000000;
+    border: 1px solid #000000;
+    border-radius: 6px;
+    box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+textarea {
+    font-size: 100%;
+    display: inline-block;   /* Shrinks to fit text width */
+    margin: 0;
+    padding: 8px 12px;
+    background-color: #ffffff;
+    color: #333;
+    border: 1px solid #000000;
+    border-radius: 6px;
+    box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.1);
+    width: 40%;
+    height: 300px;
+    vertical-align: top;
+}
+
+.container{
+    text-align:left;
+    white-space:no-wrap;
+}
